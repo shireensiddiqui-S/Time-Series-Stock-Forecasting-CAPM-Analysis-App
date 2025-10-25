@@ -62,7 +62,11 @@ Rf → Risk-free Rate (e.g., Government Bonds)
 
 E(Rm) → Expected Market Return
 
-[text](images)
+### 📸 Screenshots:
+1.![Screenshot_25-10-2025_85915_localhost](https://github.com/user-attachments/assets/385ef07a-4507-4bec-9c69-4beff2bbce3e)
+2. ![Screenshot_25-10-2025_9934_localhost](https://github.com/user-attachments/assets/59f07a17-54b6-4544-852d-57e1bb0a4fdb)
+3. ![Screenshot_25-10-2025_9249_localhost](https://github.com/user-attachments/assets/6a5670e1-0861-4591-a492-550ef9e9b032)
+4.![Screenshot_25-10-2025_916_localhost](https://github.com/user-attachments/assets/163b9e7d-cfc3-4c13-ab40-b4ab220f104d)
 
 💡 Learning Outcomes
 
